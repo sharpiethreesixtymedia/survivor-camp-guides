@@ -1,8 +1,10 @@
 # Survival Camp: The Full Beginner's Guide
 
-*Last updated Nov 25, 2026. Matches Survival Camp v0.55.0 and SharpieBot v0.54.0. The shorter version is the Quick Start.*
+*Last updated Dec 8, 2026. Matches Survival Camp v0.67.0 and SharpieBot v0.56.0. The shorter version is the Quick Start.*
 
 Hey, welcome to camp! This guide explains everything from scratch, so you don't need to know anything going in. If you get stuck, jump to the FAQ at the bottom.
+
+**Website and camp site:** this guide lives on GitHub. For everything else, visit the website at [https://sharpiethreesixty.media](https://sharpiethreesixty.media), or jump straight into camp at [https://camp.sharpiethreesixty.media](https://camp.sharpiethreesixty.media).
 
 ---
 
@@ -38,9 +40,9 @@ Survival Camp is a little pixel-art game that lives at the bottom of the screen 
 
 It works on every platform Sharpie360 goes live on: **YouTube, Rumble, Twitch, Kick and VP Zone**. It doesn't matter which one you watch on. On Twitch, Kick and VP Zone, camp's chat replies come from the **SharpieBot** account.
 
-There's also a **camp site**, camp.sharpiethreesixty.media, where you can sign in, see camp, run your Survivor and shop (section 5). The camp site is in beta testing right now; ask in the stream campground channel for early access.
+There's also a **camp site**, [camp.sharpiethreesixty.media](https://camp.sharpiethreesixty.media), where you can sign in with Discord or Google, see camp, run your Survivor, change your look and shop (section 5).
 
-**Survival Camp is tied to the SharpieBot Discord server.** You can play as a guest with no Discord at all. If you **link** your stream chat name, you get:
+**Survival Camp is tied to the SharpieBot Discord server**, but you don't need Discord to play. You can play as a guest with no account at all. If you sign in on the camp site (with **Discord or Google**) and **link** your stream chat name, you get:
 - a **gold name** (guests are white),
 - a **longer stay** in camp,
 - your **own look**: skin tone, hair color, hairstyle, body type and mood,
@@ -57,13 +59,13 @@ Linking connects your stream chat name (like your YouTube name) to your Survivor
 
 ### Steps
 1. **Get your code.** Either:
-   - in Sharpie360's Discord, type `/camp link` (SharpieBot answers privately), or
-   - on the camp site, open **Stream Links** and press **Get Link Code**.
+   - on the camp site, sign in with Discord or Google, open **Stream Links** and press **Get Link Code** (no need to go to Discord first), or
+   - in Sharpie360's Discord, type `/camp link` (SharpieBot answers privately).
    You get the full command, like `!camp link AB12CD`. The code works **once**, for **10 minutes**. Getting a new code cancels the old one.
 2. **Copy the whole command**: `!camp link YOURCODE`.
 3. **Paste it into the STREAM chat** on the platform you're watching, while Sharpie360 is live.
    - **Not in Discord!** If you paste it in Discord by mistake, SharpieBot deletes your message to keep your code safe and tells you it belongs in stream chat. Your code still works. (If the bot couldn't delete it, it cancels that code, and you'll need a fresh one.)
-4. **Check that it worked.** You'll get a reply in stream chat (`Linked! Welcome to camp, YOURNAME.`), a DM from SharpieBot, and your Survivor's name turns **gold** right away.
+4. **Check that it worked.** You'll get a reply in stream chat (`Linked! Welcome to camp, YOURNAME.`), a DM from SharpieBot if you use Discord, and your Survivor's name turns **gold** right away.
 5. **Do it again for each platform you use**, and control your **one Survivor** from each platform. When you type from another platform, your Survivor just switches its platform icon.
 
 ### Checking and removing links
@@ -89,7 +91,7 @@ Linking connects your stream chat name (like your YouTube name) to your Survivor
 
 Short on time? The [Command glossary](#command-glossary) lists every command with a one-line description.
 
-Type these in the **live stream chat**. Every command is `!camp`, a space, then a word. They aren't case-sensitive.
+Type these in the **live stream chat** or the **camp chat** (the chat box on the camp site). Every command is `!camp`, a space, then a word. They aren't case-sensitive.
 
 | Command | What it does |
 |---|---|
@@ -137,13 +139,13 @@ Type these in **Sharpie360's Discord server**. Type `/camp` and Discord shows a 
 ### Style, gear and shop
 | Command | What it does |
 |---|---|
-| `/camp look` | Skin tone, hair color and hairstyle. `random:True` rolls a new look. |
+| `/camp look` | Skin tone, hair color and hairstyle. Pick the random option to roll a new look. |
 | `/camp body` | Man or Woman. |
 | `/camp mood` | Happy, Content or Grumpy. |
 | `/camp hand` | Left, Right, Swap or Empty (tool put away). |
 | `/camp backpack` | Try on and equip what you own (section 7). |
 | `/camp shop` | Browse, preview, buy and sell (section 9). |
-| `/camp sell` | Sell an item you bought back for what you paid. |
+| `/camp sell` | Sell an item for Scrap. Bought items pay back what you paid. |
 
 ### Moving your Survivor from Discord (while live)
 `/camp join`, `/camp leave`, `/camp dance`, `/camp wave`, `/camp dance2`, `/camp cheer`, `/camp sit`, `/camp watch`, `/camp getup` work just like the `!camp` versions.
@@ -156,16 +158,17 @@ Type these in **Sharpie360's Discord server**. Type `/camp` and Discord shows a 
 
 ## 5. The camp site
 
-**camp.sharpiethreesixty.media** shows camp live, on any screen, including phones. The camp site is in beta testing right now; ask in the stream campground channel for early access.
+**[camp.sharpiethreesixty.media](https://camp.sharpiethreesixty.media)** shows camp live, on any screen, including phones.
 
-- **Sign in** with **Discord** or **Google** (coming soon). Google sign-in won't need a YouTube channel.
+- **Sign in** with **Discord** or **Google**. Either one is your anchor account, and you don't need to go to Discord first. Google sign-in doesn't need a YouTube channel.
 - **No stream chat name needed.** Signed in, you can press **Join** (or type `!camp join` in the site chat) and walk in under your camp name. Link a stream chat name later and it's still one Survivor.
-- **Actions:** join, leave, emotes, walk left/right/stop, Go To (press it, then tap the spot), hands. On a keyboard: A or ← walks left, D or → walks right, S or ↓ stops.
+- **Actions:** join, leave, emotes, walk left/right/stop, Go To (press it, then tap the spot), sit, watch and get up. On a keyboard: A or ← walks left, D or → walks right, S or ↓ stops.
 - **Daily button:** claim your daily Scrap here or with `/camp daily`. Once a day either way.
 - **Backpack:** your items, the Storage Chest and gifts (section 7).
 - **Driftwood Nest:** the shop hut in camp (section 9).
 - **Stream Links:** your linked chat names, Get Link Code, and Unlink.
-- **Anchored Accounts** (in Settings): the sign-ins that open your Survivor. Add a second one (say Google as well as Discord, once Google sign-in is live) so you can sign in either way. You always keep at least one. Already have a Survivor? Sign in with that account first, so you don't start a new one by mistake.
+- **Your Look** (in Settings): body, skin, hairstyle, hair color and mood, free, saved as you pick. **Tool hand** is in Settings too.
+- **Anchored Accounts** (in Settings): the sign-ins that open your Survivor. Add a second one (say Google as well as Discord) so you can sign in either way. You always keep at least one. Already have a Survivor? Sign in with that account first, so you don't start a new one by mistake.
 - You stay signed in for 30 days while you keep using the site.
 
 ---
@@ -184,7 +187,7 @@ Type these in **Sharpie360's Discord server**. Type `/camp` and Discord shows a 
 | Unlink | `!camp unlink` (this name only) | `/camp unlink` |
 | Hand | `!camp hand left` | `/camp hand` |
 | Stream codes | `!camp scrap WORD` | no |
-| Look, body, mood | no | `/camp look`, `/camp body`, `/camp mood` |
+| Look, body, mood | no (camp site Settings) | `/camp look`, `/camp body`, `/camp mood` |
 | Wallet and daily | no | `/camp wallet`, `/camp daily` |
 | Backpack and shop | no | `/camp backpack`, `/camp shop` |
 
@@ -202,14 +205,20 @@ The backpack is where you **try on and wear** your items. Open it with `/camp ba
 - In Discord: pick a tab (All items, Heads, Bodies, Tools, Accessories), tap a number to **try it on**, then press **Equip** to keep it. **Unequip all** shows the plain Survivor. Buttons stop after 10 minutes; just run it again.
 - On the camp site: tap or double-tap an item to equip it. The backpack holds 50 items.
 - **Storage Chest** (camp site): extra room for gear. Tier I is 24 slots for 500 Scrap, II is 48 for 1,000, III is 96 for 2,000. Store, Take or Swap items between the backpack and the chest.
-- **Gifts** (camp site): give an item you **bought** to another Survivor. If they already own it, you can pick a different item or send its Scrap value instead. Free items can't be gifted. A gift you receive shows a pop-up and a NEW mark.
+- **Gifts** (camp site): give any item you own to another Survivor, free starter items too. If they already own it, you can pick a different item or send its Scrap value instead. You always keep at least one outfit, so your last outfit can't be gifted. A gift you receive shows a pop-up and a NEW mark.
 - Changes show on screen **within about a minute**, even if your Survivor is already in camp.
 
 ### Starter Picks
-Linked members get a one-time, free **Starter Picks** tab in `/camp backpack`: choose up to **2 heads, 2 outfits and 2 tools** from the starter items (not Vollie), then press **Lock In** and confirm. The same picker is in the backpack on the camp site. Your picks are yours for good and can't be changed.
+Linked members get a one-time, free **Starter Picks** tab in `/camp backpack`: choose up to **2 heads, 2 outfits and 2 tools** from the starter items, then press **Lock In** and confirm. The same picker is in the backpack on the camp site. Your picks are yours for good and can't be changed.
 
 ### Founding Survivors
-Everyone who linked by **Sun Nov 8, 2026, 8 AM Central** is a **Founding Survivor**: a gold tag on the backpack picture, a gold glow in camp, the Founding Survivor Discord role, and every starter item except Vollie, free. That window has closed.
+The Founding Survivor window is open through **Thu Dec 31, 2026, 11:59 PM Central**. Everyone who signs in on the camp site or links in that window is a **Founding Survivor** and gets:
+- every starter item free,
+- a gold Founding Survivor tag on the backpack picture,
+- a gold glow around their Survivor in camp,
+- the gold Founding Survivor role in Discord (cosmetic only).
+
+Founding Survivors already own every starter item, so they don't need Starter Picks. Free starter items can be sold or gifted like any other item, as long as you keep at least one outfit.
 
 ---
 
@@ -259,7 +268,7 @@ Shop two ways:
 
 You can't be charged twice, and your balance can't go below zero.
 
-**Selling:** sell an item you bought for exactly what you paid, in `/camp shop`, `/camp sell` or at the Nest. One sale a minute. Free items (Starter Picks, founder items) can't be sold. A worn item is taken off.
+**Selling:** sell any item you own in `/camp shop`, `/camp sell` or at the Nest. An item you bought pays back exactly what you paid. A free starter item (a Starter Pick or founder item) pays its shop price, so you can turn starter gear into Scrap for something better. You always keep at least one outfit, so your last outfit can't be sold. Hats and tools have no limit. One sale a minute. A worn item is taken off.
 
 **Sets:** Leaf, Beach, Pajamas, Hide, Fur, Santa and Snowman, each a head plus a body. Pieces are sold one at a time; there are no bundle deals.
 
@@ -316,9 +325,9 @@ Every so often your Survivor uses its tool: the stone knife whittles, the torch 
 
 ## 10. Customizing your Survivor's look
 
-All looks are **free** and set in Discord. Changes show on screen within about a minute.
+All looks are **free**. Set them in Discord, or on the camp site in **Your Look** (in Settings). Changes show on screen within about a minute.
 
-- **`/camp look`:** skin tone (light, default, tan, brown, deep), hair color (brown, black, dark brown, blonde, auburn, gray, or any `custom_hair` hex like `#3fa7ff`), hairstyle (Default, Short, Buzz, Tied, Messy, Ponytail, Long, Bun, Bob/Fro, Bald). `random:True` rolls a new look.
+- **`/camp look`:** skin tone (light, default, tan, brown, deep), hair color (brown, black, dark brown, blonde, auburn, gray, or a custom color code like #3fa7ff), hairstyle (Default, Short, Buzz, Tied, Messy, Ponytail, Long, Bun, Bob/Fro, Bald). Pick the random option to roll a new look.
 - **`/camp body`:** Man or Woman.
 - **`/camp mood`:** Happy, Content or Grumpy.
 - **`/camp hand`:** which hand holds your tool.
@@ -347,7 +356,7 @@ Camp holds **20 Survivors**, and the streamer can pause joins. *(These are the d
 
 - **Jest the cat:** Sharpie360's black polydactyl cat. She wanders, sits, naps and sometimes sits next to a Survivor. Only the streamer controls her.
 - **Platform icons:** the little logo before your name shows where you last typed from. YouTube names show without the `@`.
-- **Privacy:** camp only knows your **public chat name**. Linking saves your platform, public chat name, a scrambled (one-way) version of your Discord ID, and your look. Google sign-in (coming soon) shares your email and name to sign you in, but camp stores only the account id. Passwords and tokens are never asked for or kept. Link codes are hidden in the logs.
+- **Privacy:** from stream chat, camp only knows your **public chat name**. Linking saves your platform and public chat name. Signing in with Discord or Google saves only that account's ID number; your Google email, name and picture are never saved. Your look is saved too. Passwords are never asked for, and sign-in tokens are never kept. The full details are in the Privacy Policy linked from the camp site's Settings. Link codes are hidden in the logs.
 - **Not live:** Discord camp commands say camp isn't open. Your look, items and links are all saved.
 
 ---
@@ -368,7 +377,7 @@ Camp holds **20 Survivors**, and the streamer can pause joins. *(These are the d
 Make sure it's at the start of your message, with a space. Other reasons: camp is full, joins are paused, or Sharpie360 isn't live.
 
 **I typed a `!camp` command in Discord and got a tip.**
-`!` commands go in stream chat. In Discord, use the slash version.
+`!` commands go in stream chat or the camp chat on the camp site. In Discord, use the slash version.
 
 **The bot deleted my message in Discord!**
 You pasted your link code there. Paste it in **stream** chat instead.
@@ -386,7 +395,7 @@ Give it about a minute, and check that you pressed **Equip** (trying on doesn't 
 Not if both are linked. Guests get one per platform.
 
 **I can't sell or gift an item.**
-Free items (Starter Picks, founder items) can't be sold or gifted.
+You always keep at least one outfit, so your last outfit can't be sold or gifted. Get another outfit first, then try again. Storage Chests and a few special items can't be sold.
 
 **Someone asked for my password to "link" me.**
 That's a scam. Linking only ever uses the one-time code. Report it to the staff.
@@ -398,7 +407,7 @@ That's a scam. Linking only ever uses the one-time code. Report it to the staff.
 
 ## Command glossary
 
-Every Survival Camp command in one place. `!` commands go in **stream chat** (YouTube, Rumble, Twitch, Kick, VP Zone). `/` commands go in **Discord**.
+Every Survival Camp command in one place. `!` commands go in **stream chat** (YouTube, Rumble, Twitch, Kick, VP Zone) or the **camp chat** on the camp site. `/` commands go in **Discord**.
 
 *`/` only works in Discord. Twitch and Kick block slash commands they don't know, so stream chat uses `!`.*
 
@@ -455,7 +464,7 @@ Older forms still work: `!joincamp`, `!leavecamp`, `!dance`, `!wave`, `!spin`, `
 - `/camp getup` · your Survivor stands back up
 
 **Look and gear**
-- `/camp look` · set your Survivor's skin tone, hair color and hairstyle (free; `random:True` rolls a new look)
+- `/camp look` · set your Survivor's skin tone, hair color and hairstyle (free; the random option rolls a new look)
 - `/camp body` · set your Survivor's body type: Man or Woman
 - `/camp mood` · set your Survivor's face: Happy, Content or Grumpy
 - `/camp hand` · set your Survivor's dominant hand (Left, Right, Swap, or Empty to put the tool away)
@@ -465,7 +474,7 @@ Older forms still work: `!joincamp`, `!leavecamp`, `!dance`, `!wave`, `!spin`, `
 - `/camp wallet` · see your Scrap, XP and rank
 - `/camp daily` · claim your daily Scrap
 - `/camp shop` · browse, preview, buy and sell gear for your Survivor
-- `/camp sell` · sell an item you bought back for what you paid
+- `/camp sell` · sell an item for Scrap. Bought items pay back what you paid
 
 **Account**
 - `/camp link` · get a one-time code to link a stream chat name to your Survivor

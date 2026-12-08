@@ -1,18 +1,22 @@
 # 🏕️ Survival Camp: Quick Start
 Survival Camp is the pixel-art game at the bottom of the screen during our adventures. Type `!camp join` in stream chat and your own little Survivor walks into camp. Jest the cat hangs out too. 🐈
 
+**Website & Camp Site**
+This guide lives on GitHub. For everything else, visit the website at [https://sharpiethreesixty.media](https://sharpiethreesixty.media), or jump straight into camp at [https://camp.sharpiethreesixty.media](https://camp.sharpiethreesixty.media).
+
 **Where You Type Commands**
-- `!` commands go in **stream chat** (YouTube, Rumble, Twitch, Kick, VP Zone)
+- `!` commands go in **stream chat** (YouTube, Rumble, Twitch, Kick, VP Zone) or the **camp chat** (the chat box on the camp site)
 - `/` commands go in **Discord**
-- The **camp site** camp.sharpiethreesixty.media: sign in with Discord or Google (coming soon) to get the full Survival Camp experience. Beta testing only for now: ask in **Stream Campground** for early access
+- The **camp site** [camp.sharpiethreesixty.media](https://camp.sharpiethreesixty.media): sign in with Discord or Google to get the full Survival Camp experience. You don't need to go to Discord first.
 - `/` only works in Discord. Twitch and Kick block slash commands they don't know, so stream chat uses `!`.
 
-**Link Your Account (Once Per Platform)**
-1. In Discord, type `/camp link` (or press **Get Link Code** on the camp site).
+**Keep Your Survivor (Sign In, Then Link Once Per Platform)**
+Sign in on the camp site with **Discord or Google**. Either one is your anchor account and keeps your Survivor yours. Then link your stream chat name so your chatting counts too:
+1. On the camp site, open **Stream Links** and press **Get Link Code** (or type `/camp link` in Discord).
 2. You get a line like `!camp link AB12CD`. The code works once, for 10 minutes.
 3. Copy that whole line.
 4. Paste it in **stream chat** while we're live. Not in Discord!
-5. Your name turns gold and SharpieBot DMs you. Done. No passwords, ever.
+5. Your name turns gold (and SharpieBot DMs you if you use Discord). Done. No passwords, ever.
 
 Watch on more than one platform? Link each one and control your Survivor from each platform.
 
@@ -22,7 +26,7 @@ Watch on more than one platform? Link each one and control your Survivor from ea
 - Your own look and gear
 - Watch-time Scrap and stream codes
 - A one-time **100 Scrap welcome bonus**
-- Free **Starter Picks**: 2 hats, 2 outfits and 2 tools in your backpack, whether you join on Discord or the camp site
+- Free starter gear: sign in or link by **Dec 31, 2026, 11:59 PM CT** to be a **Founding Survivor** and get every starter item free. After that, new Survivors get free **Starter Picks**: 2 hats, 2 outfits and 2 tools in your backpack, whether you join on Discord or the camp site
 
 ## Starter Commands
 
@@ -38,7 +42,7 @@ Watch on more than one platform? Link each one and control your Survivor from ea
 - `/camp link` · get a code to link your Survivor
 - `/camp join` · your Survivor walks into camp (while live)
 - `/camp daily` · claim your daily Scrap
-- `/camp look` · set your Survivor's skin, hair and hairstyle (free)
+- `/camp look` · set your Survivor's skin, hair and hairstyle (free; also in **Your Look** in Settings on the camp site)
 - `/camp backpack` · try on and equip your Survivor's gear
 - `/camp shop` · browse and buy gear for your Survivor
 - `/camp help` · see the stream chat commands
@@ -63,9 +67,9 @@ Scavenger 60 · Forager 200 · Nomad 500 · Pathfinder 1,100 · Ranger 2,000 · 
 
 Coming soon: WILSON! (190) and Campfire (250).
 
-**The Camp Site** camp.sharpiethreesixty.media
-- The camp site is in beta testing right now; ask in the stream campground channel for early access.
-- Sign in with Discord or Google (coming soon). No stream chat name needed to join.
+**The Camp Site** [camp.sharpiethreesixty.media](https://camp.sharpiethreesixty.media)
+- Sign in with Discord or Google. No stream chat name needed to join, and you don't need to go to Discord first.
+- Hang out with chat, emote, and change your look anytime in **Settings > Your Look**.
 - Walk into the **Driftwood Nest** hut to shop. Inside it, `!camp` commands don't work, so head back to camp first.
 - Backpack, Storage Chest, gifts and the Daily button live here too.
 
