@@ -225,7 +225,8 @@ Founding Survivors already own every starter item, so they don't need Starter Pi
 ## 8. Scrap, ranks and earning
 
 - **Scrap** is camp's currency. You spend it in the shop. It has no real-money value.
-- Earned Scrap also counts as **XP**. XP is a lifetime total, never goes down, and sets your **rank**. Spending Scrap never lowers XP.
+- Earning Scrap also gives you **XP**. XP is a lifetime total, never goes down, and sets your **rank**. Spending Scrap never lowers XP.
+- The daily, chatting, voice chat and watching live now pay **double Scrap**, but the XP stayed the same, so you get 1 XP for every 2 Scrap from those. The extra Scrap doesn't add extra XP, so ranks take as long as before. Stream codes give 1 XP for each Scrap.
 - Everyone in the Discord server has a wallet. You need to be linked to earn watch-time Scrap and stream codes.
 - Check it with `/camp wallet`, or see your Scrap at the top of the camp site.
 
@@ -233,14 +234,14 @@ Founding Survivors already own every starter item, so they don't need Starter Pi
 | Way | How much |
 |---|---|
 | Welcome bonus | **100** once |
-| Daily (`/camp daily` or the site's Daily button) | **16** on day 1, **+1** for each day in a row, up to **25**. Resets at midnight Central. Miss a day and the streak starts over. |
-| Chatting in Discord | 2 per message, one counted a minute, up to 120 a day |
-| Voice chat | 1 every 5 minutes with 2 or more people, up to 60 a day |
-| Watching live (linked) | 1 per 5 active minutes, up to 36 a day |
+| Daily (`/camp daily` or the site's Daily button) | **32** on day 1, **+2** for each day in a row, up to **50**. Resets at midnight Central. Miss a day and the streak starts over. |
+| Chatting in Discord | 4 per message, one counted a minute, up to 240 a day |
+| Voice chat | 2 every 5 minutes with 2 or more people, up to 120 a day |
+| Watching live (linked) | 2 per 5 active minutes, up to 72 a day |
 | Stream codes (linked) | `!camp scrap WORD` when a code shows on screen. Usually **20**. Normal codes pay up to **100**, with a **100 a day** cap. **Special Drops** pay up to **500** and skip the daily cap. Once per code. |
 | Rank-ups | Bonus Scrap for each new rank (see below). Rank bonus Scrap isn't XP. |
 
-Typical pace: regulars make about **7-13 a day**, the most active folks **28-43**, casual drop-ins **1-4** (before the daily and stream codes).
+Typical pace: regulars make about **14-26 a day**, the most active folks **56-86**, casual drop-ins **2-8** (before the daily and stream codes).
 
 ### Ranks
 | Rank | XP needed | Rank-up bonus |

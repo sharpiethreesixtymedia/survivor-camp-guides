@@ -51,11 +51,12 @@ Watch on more than one platform? Link each one and control your Survivor from ea
 
 ## Scrap, Shop & Camp Site
 
-**Earning Scrap** (earned Scrap is also XP)
-- `/camp daily` or the site's Daily button: 16 on day 1, +1 per day in a row, up to 25
-- Discord chat: 2 per message (one a minute), up to 120/day
-- Voice chat: 1 per 5 min (2+ people), up to 60/day
-- Watching live (linked): 1 per 5 min, up to 36/day
+**Earning Scrap** (earning Scrap also gives XP)
+- `/camp daily` or the site's Daily button: 32 on day 1, +2 per day in a row, up to 50
+- Discord chat: 4 per message (one a minute), up to 240/day
+- Voice chat: 2 per 5 min (2+ people), up to 120/day
+- Watching live (linked): 2 per 5 min, up to 72/day
+- The daily, chat, voice and watching pay double Scrap but the same XP as before (1 XP per 2 Scrap), so ranks take as long as before
 - Stream codes (linked): usually 20, normal codes up to 100, 100/day cap. **Special Drops** up to 500 and skip the cap
 - Rank-ups: 25 bonus Scrap for Scavenger, +25 per rank, up to 225 for Apex
 
