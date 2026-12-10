@@ -1,6 +1,6 @@
 # Survival Camp: The Full Beginner's Guide
 
-*Last updated Dec 8, 2026. Matches Survival Camp v0.67.0 and SharpieBot v0.56.0. The shorter version is the Quick Start.*
+*Last updated Dec 9, 2026. Matches Survival Camp v0.69.0 and SharpieBot v0.57.0. The shorter version is the Quick Start.*
 
 Hey, welcome to camp! This guide explains everything from scratch, so you don't need to know anything going in. If you get stuck, jump to the FAQ at the bottom.
 
@@ -144,7 +144,8 @@ Type these in **Sharpie360's Discord server**. Type `/camp` and Discord shows a 
 | `/camp mood` | Happy, Content or Grumpy. |
 | `/camp hand` | Left, Right, Swap or Empty (tool put away). |
 | `/camp backpack` | Try on and equip what you own (section 7). |
-| `/camp shop` | Browse, preview, buy and sell (section 9). |
+| `/camp shop` | Browse, preview, buy and sell (section 9). The Sets view has a Buy Set button. |
+| `/camp buyset` | Buy a head and body set together for less (section 9). Pick a set from the list. It shows the price and what you save, then asks before buying. |
 | `/camp sell` | Sell an item for Scrap. Bought items pay back what you paid. |
 
 ### Moving your Survivor from Discord (while live)
@@ -189,7 +190,7 @@ Type these in **Sharpie360's Discord server**. Type `/camp` and Discord shows a 
 | Stream codes | `!camp scrap WORD` | no |
 | Look, body, mood | no (camp site Settings) | `/camp look`, `/camp body`, `/camp mood` |
 | Wallet and daily | no | `/camp wallet`, `/camp daily` |
-| Backpack and shop | no | `/camp backpack`, `/camp shop` |
+| Backpack and shop | no | `/camp backpack`, `/camp shop`, `/camp buyset` |
 
 If you type `!camp join` in **Discord**, SharpieBot gives you a gentle tip to use the slash version. `/camp ...` typed in **stream chat** does nothing.
 
@@ -264,17 +265,36 @@ When you rank up, camp says so in stream chat and on the camp site.
 ## 9. The shop
 
 Shop two ways:
-- **Discord:** `/camp shop`. Filters: All, Heads, Bodies, Tools, Accessories, Holidays, Specials, Sets. **Preview** shows the item alone or on your Survivor. **Buy** asks you to confirm. **Sell** shows on items you can sell.
-- **The Driftwood Nest** on the camp site: click the hut in camp (or the Shop tab) and your Survivor walks in. Walk with W A S D or the arrows (a pad on phones), and press **E** at the counter to open the shop window. **Leave Shop** or the stairs take you back out.
+- **Discord:** `/camp shop`. Filters: All, Heads, Bodies, Tools, Accessories, Holidays, Specials, Sets. **Preview** shows the item alone or on your Survivor. **Buy** asks you to confirm. **Sell** shows on items you can sell. The Sets view has a **Buy Set** button, and `/camp buyset` does the same thing (see Buy Set below).
+- **The Driftwood Nest** on the camp site: click the hut in camp (or the Shop tab) and your Survivor walks in. Walk with W A S D or the arrows (a pad on phones), and press **E** at the counter to open the shop window. **Leave Shop** or the stairs take you back out. The shop's **Sets** tab has a **Buy Set** button.
 
 You can't be charged twice, and your balance can't go below zero.
 
-**Selling:** sell any item you own in `/camp shop`, `/camp sell` or at the Nest. An item you bought pays back exactly what you paid. A free starter item (a Starter Pick or founder item) pays its shop price, so you can turn starter gear into Scrap for something better. You always keep at least one outfit, so your last outfit can't be sold. Hats and tools have no limit. One sale a minute. A worn item is taken off.
+**Selling:** sell any item you own in `/camp shop`, `/camp sell` or at the Nest. An item you bought pays back exactly what you paid. A piece that came in a set pays back its share of what you paid for the set. A free starter item (a Starter Pick or founder item) pays its shop price, so you can turn starter gear into Scrap for something better. You always keep at least one outfit, so your last outfit can't be sold. Hats and tools have no limit. One sale a minute. A worn item is taken off.
 
-**Sets:** Leaf, Beach, Pajamas, Hide, Fur, Santa and Snowman, each a head plus a body. Pieces are sold one at a time; there are no bundle deals.
+### Buy Set
+A set is one head and one body that go together. Buy both at once with **Buy Set** and pay **10% less** than the two pieces cost apart, rounded down to the nearest 5 Scrap. If the pieces are on sale, the set price follows the sale. There are 9 sets:
+
+| Set | Pieces | Set price | Normal price |
+|---|---|---|---|
+| Leaf | Leaf crown + Leaf wrap | **145** | 165 |
+| Hide | Hide cap + Hide tunic | **185** | 210 |
+| Fur | Fur hood + Fur coat | **245** | 275 |
+| Beach | Sunhat + Swimsuit | **170** | 190 |
+| Pajamas | Nightcap + Pajamas | **170** | 190 |
+| Santa | Santa Hat + Santa Suit | **315** | 350 |
+| Snowman | Snowman Head + Snowman Body | **380** | 425 |
+| Castaway Santa | Sailcloth Santa Hat + Sailcloth Santa Coat | **315** | 350 |
+| Castaway Snowman | Coconut-Hat Snowman Head + Frond-Scarf Snowman Body | **380** | 425 |
+
+- **On the camp site:** open the **Sets** tab in the Driftwood Nest. Each set shows its price with the normal price crossed out and a **Buy Set** button. Pick a head or body that belongs to a set and a **Set deal** card shows the same button.
+- **In Discord:** in `/camp shop`, open the **Sets** view and press **Buy Set** (it shows the price). Or type `/camp buyset` and pick a set from the list. It shows the price and what you save, then asks **Yes** or **Cancel** before it buys.
+- **One payment:** both pieces arrive together and your Scrap is charged once. If something goes wrong, you aren't charged.
+- **Owning a piece:** a set deal only shows if you own **neither** piece. If you already have one, buy the other piece on its own.
+- **Selling later:** each piece pays back its share of the set price you paid.
 
 ### Prices (Scrap)
-60 items you can buy, plus 5 camp-only accessories and 2 coming soon.
+70 items you can buy, plus 5 camp-only accessories and 2 coming soon.
 
 **Starter** (22 items)
 | Heads | | Bodies | | Tools | |
@@ -314,6 +334,8 @@ You can't be charged twice, and your balance can't go below zero.
 **🎃 Halloween** (on sale through December): Witch Hat 150, Pirate Hat + Eye Patch 175, Ghost Sheet 175, Jack-O'-Lantern 225, Skeleton Suit 200, Zombie Rags 200, TOT Bag 125.
 
 **🎄 Christmas:** Santa Hat 150, Santa Suit 200, Snowman Head 225, Snowman Body 200, Antlers 150, Ugly Sweater 200, Candy Cane Sword 175, Wrapped Gift 125, Snowball 150, Twinkle Lights 150 (an accessory).
+
+**🎄 Castaway Christmas** (an island-made version of each Christmas item, same prices): Sailcloth Santa Hat 150, Sailcloth Santa Coat 200, Coconut-Hat Snowman Head 225, Frond-Scarf Snowman Body 200, Driftwood Antlers 150, Frond Knit Sweater 200, Driftwood Candy Sword 175, Palm-Wrapped Gift 125, Sea-Foam Snowball 150, Sea Glass Lights 150 (an accessory).
 
 **Camp-only accessories:** Camp Bandana, Driftwood Shades, Sea Breeze Scarf, Tideline Shells and Trail Patch Sash. They show in the shop, but they **can't be bought with Scrap** right now (the Nest marks them "Equip only"). If you have one, wear it in the accessory slot.
 
@@ -398,6 +420,9 @@ Not if both are linked. Guests get one per platform.
 **I can't sell or gift an item.**
 You always keep at least one outfit, so your last outfit can't be sold or gifted. Get another outfit first, then try again. Storage Chests and a few special items can't be sold.
 
+**I don't see a Buy Set button for a set.**
+A set deal only shows if you own neither piece. If you already have one piece, buy the other on its own. A set also hides while one of its pieces isn't for sale.
+
 **Someone asked for my password to "link" me.**
 That's a scam. Linking only ever uses the one-time code. Report it to the staff.
 
@@ -475,6 +500,7 @@ Older forms still work: `!joincamp`, `!leavecamp`, `!dance`, `!wave`, `!spin`, `
 - `/camp wallet` · see your Scrap, XP and rank
 - `/camp daily` · claim your daily Scrap
 - `/camp shop` · browse, preview, buy and sell gear for your Survivor
+- `/camp buyset` · buy a head and body set together for 10% less (pick a set; it shows the price and asks first)
 - `/camp sell` · sell an item for Scrap. Bought items pay back what you paid
 
 **Account**

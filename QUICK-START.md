@@ -45,6 +45,7 @@ Watch on more than one platform? Link each one and control your Survivor from ea
 - `/camp look` · set your Survivor's skin, hair and hairstyle (free; also in **Your Look** in Settings on the camp site)
 - `/camp backpack` · try on and equip your Survivor's gear
 - `/camp shop` · browse and buy gear for your Survivor
+- `/camp buyset` · buy a head and body set together for 10% less
 - `/camp help` · see the stream chat commands
 
 📖 Every command (walking, sitting, tool hand, stream codes and more) is in the [Command glossary](FULL-GUIDE.md#command-glossary).
@@ -64,7 +65,9 @@ Watch on more than one platform? Link each one and control your Survivor from ea
 Scavenger 60 · Forager 200 · Nomad 500 · Pathfinder 1,100 · Ranger 2,000 · Survivalist 3,750 · Legend 6,250 · Paragon 10,000 · Apex 15,000
 
 **The Shop** 🎄
-60 items to buy, including Halloween 🎃 (through December) and **Christmas**: Santa Hat 150, Santa Suit 200, Snowman Head 225, Snowman Body 200, Candy Cane Sword 175, Wrapped Gift 125, Snowball 150 (it gets thrown!), Antlers 150, Ugly Sweater 200, Twinkle Lights 150.
+70 items to buy, including Halloween 🎃 (through December) and **Christmas**: Santa Hat 150, Santa Suit 200, Snowman Head 225, Snowman Body 200, Candy Cane Sword 175, Wrapped Gift 125, Snowball 150 (it gets thrown!), Antlers 150, Ugly Sweater 200, Twinkle Lights 150. **Castaway Christmas** has an island-made version of each one, at the same prices.
+
+**Buy Set:** buy a head and body set together for 10% less, rounded down to the nearest 5 Scrap (the Santa set is 315 instead of 350, for example). Press **Buy Set** in the Sets tab of the camp site shop or in the Sets view of `/camp shop`, or type `/camp buyset` and pick a set. It asks first and charges once. It only shows if you own neither piece. There are 9 sets, and every price is in the [Full Guide](FULL-GUIDE.md#9-the-shop).
 
 Coming soon: WILSON! (190) and Campfire (250).
 
